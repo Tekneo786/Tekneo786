@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**Tekneo786/Tekneo786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Hamid
 
-Here are some ideas to get you started:
+Junior DevOps Engineer focused on building, automating, and operating
+cloud infrastructure using modern DevOps practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work with AWS, Docker, Terraform, and CI/CD pipelines to design
+secure, scalable, and repeatable environments, with a strong emphasis
+on Infrastructure as Code, reliability, and continuous improvement.
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=Tekneo786&color=blue)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/devopshamid)
+
+## 🧰 Tech Stack
+
+![AWS](https://img.shields.io/badge/AWS-orange?logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
+![Terraform](https://img.shields.io/badge/Terraform-purple?logo=terraform)
+![ECS](https://img.shields.io/badge/AWS_ECS-orange)
+![Linux](https://img.shields.io/badge/Linux-black?logo=linux)
+![Bash](https://img.shields.io/badge/Bash-green?logo=gnu-bash)
+
+
+
+
+
